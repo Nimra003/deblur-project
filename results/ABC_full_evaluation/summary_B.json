@@ -1,0 +1,30 @@
+{
+  "GoPro": {
+    "images": 1111,
+    "expected": 1111,
+    "psnr": 32.76937785778578,
+    "ssim": 0.9374994149414942,
+    "median_seconds": 4.327
+  },
+  "HIDE": {
+    "images": 2025,
+    "expected": 2025,
+    "psnr": 31.155067259259262,
+    "ssim": 0.9211202765432098,
+    "median_seconds": 4.318
+  },
+  "RealBlur_R": {
+    "images": 980,
+    "expected": 980,
+    "psnr": 34.02157387755102,
+    "ssim": 0.945732418367347,
+    "median_seconds": 2.377
+  },
+  "RealBlur_J": {
+    "images": 980,
+    "expected": 980,
+    "psnr": 26.666523163265307,
+    "ssim": 0.8224133367346939,
+    "median_seconds": 2.374
+  }
+}
